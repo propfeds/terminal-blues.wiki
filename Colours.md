@@ -4,16 +4,16 @@ Just kidding. The default palette contains 20 colours.
 
 ## Palette: Blues
 
-0. ** #000000** Pure Black: Renders as transparent in game.
-1. ** #ffffff** Pure White: Text, silver, the undead, except ghosts.
-2. ** #00ff00** Pure Green: Renders as pure black in game.
-3. ** #6b2b33** Burgundy: Mostly used in fire spells.
-4. ** #b33425** Red: Of all things barbaric in nature.
-5. ** #de4070** Orange: Fire.
-6. ** #fab084** Flesh: Flesh.
-7. ** #e0d078** Yellow: Lightning, scrolls, sandals for some reason.
-8. ** #d1b215** Gold: Gold, acid.
-9. ** #475227** Earth Green: Of most things wooden and earthen.
+0. **#000000** Pure Black: Renders as transparent in game.
+1. **#ffffff** Pure White: Text, silver, the undead, except ghosts.
+2. **#00ff00** Pure Green: Renders as pure black in game.
+3. **#6b2b33** Burgundy: Mostly used in fire spells.
+4. **#b33425** Red: Of all things barbaric in nature.
+5. **#de4070** Orange: Fire.
+6. **#fab084** Flesh: Flesh.
+7. **#e0d078** Yellow: Lightning, scrolls, sandals for some reason.
+8. **#d1b215** Gold: Gold, acid.
+9. **#475227** Earth Green: Of most things wooden and earthen.
 10. **#4c8f25** Green: Foliage, poison trap, and a few green monsters.
 11. **#5acc5e** Bright Green: Poisonous beings (except Animated Trees).
 12. **#88e8e8** Teal: Ice, glass.
