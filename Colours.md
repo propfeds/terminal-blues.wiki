@@ -4,8 +4,8 @@ Just kidding. The default palette contains 21 colours.
 
 ## Palette: Blues
 
-**Idx**   **R**     **G**     **B**     **Name**            **Description**
-0     0     0     0     Pure Black      Renders as transparent in game.
+**Idx****R**     **G**     **B**     **Name**            **Description**
+0. #000000 Pure Black: Renders as transparent in game.
 
 1   255   255   255     Pure White      Text, silver, the undead, except ghosts.
 
