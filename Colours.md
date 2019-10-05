@@ -1,0 +1,43 @@
+This tileset only has one: Blue.
+
+Just kidding. The default palette contains 21 colours.
+
+## Palette: Blues
+
+**Idx**   **R**     **G**     **B**     **Name**            **Description**
+0     0     0     0     Pure Black      Renders as transparent in game.
+1   255   255   255     Pure White      Text, silver, the undead, except ghosts.
+2     0   255     0     Pure Green      Renders as pure black in game.
+3   107    43    51     Burgundy        Mostly used in fire spells.
+4   179    52    37     Red             Of all things barbaric in nature.
+5   222   112    64     Orange          Fire.
+6   250   176   132     Flesh           Flesh.
+7   224   208   120     Yellow          Lightning, scrolls, sandal.
+8   209   178    21     Gold            Gold, acid.
+9    71    82    39     Earth Green     Of most things wooden and earthen.
+10   76   143    37     Green           Foliage, poison trap, and a few green monsters.
+11   90   204    94     Bright Green    Poisonous beings.
+12  136   232   232     Teal            Ice and glass.
+13   82   194   217     Iron Blue       Iron and the common monsters.
+14   64   146   184     Brick Blue      Room and stairs.
+15   48   114   161     Stone Blue      Corridor and the waters.
+16   31    77   122     Dark Blue       Mostly used in ice spells.
+17   48    67    92     Grey            Leather, smoke and stealth.
+18   19    31    54     Terminal Blue   The ground you stand on.
+19    8    11    33     Terminal Black  The unknown.
+20   50    50   156     Dark Violet     Mostly purple stuff, also teleport trap.
+21   82    68   189     Purple          Of all things magical.
+
+## Scheming for spell icons
+- Arcane / Generic: White, Yellows, Teal, Blues, Purple tails
+- Force: White, Yellow, Gold, Grey wind traces, Green leaves
+- Poison / Nature: Greens
+- Fire: White, Reds, Grey glow, Terminal Blue and Black background
+- Ice: White, Teal, Blues, Blue aura
+- Lightning: Yellows, Grey glow, Terminal Blue and Black background
+- Acid: White, Yellows, Wood Green stench
+- Soul: White, Teal, Brick Blue, occasionally Iron Blue, Grey stench, Black background
+
+## Difficulties
+- POWDER uses 15-bit RGB. These will not be the shades you will see in game.
+- I hope you know how difficult it is to adjust the entire palette over and over for when your spells turn greyscale and your minimap forces colours closest to a few *hardcoded* ones.
